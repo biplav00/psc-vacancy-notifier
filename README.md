@@ -35,4 +35,4 @@ GitHub's own `schedule:` can start runs hours late, so [cron-job.org](https://cr
 `check.yml` at exactly 09:00 Nepal time with `POST https://api.github.com/repos/<owner>/<repo>/actions/workflows/check.yml/dispatches`,
 body `{"ref":"main"}`, headers `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`,
 `X-GitHub-Api-Version: 2022-11-28` and `Content-Type: application/json`, time zone Asia/Kathmandu.
-The token is a fine-grained one limited to this repo (and meroshare-automated) with **Actions: Read and write** only.
+The token is a fine-grained one with **Actions: Read and write** as its only permission.
