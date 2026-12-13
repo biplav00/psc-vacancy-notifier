@@ -1,6 +1,6 @@
 # Vacancy notifier
 
-Every 3 hours, GitHub Actions checks for new vacancies (currently PSC Nepal's संगठित संस्था vacancy notices) and posts them to Discord. It uses Python 3 with the standard library only, so there's nothing to install.
+Once a day (09:00 Nepal time), GitHub Actions checks for new vacancies (currently PSC Nepal's संगठित संस्था vacancy notices) and posts them to Discord. It uses Python 3 with the standard library only, so there's nothing to install.
 
 ## Setup
 1. In Discord, open Channel settings → Integrations → Webhooks → New Webhook, then copy its URL.

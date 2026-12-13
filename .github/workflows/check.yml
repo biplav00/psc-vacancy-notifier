@@ -1,7 +1,7 @@
 name: check vacancies
 on:
   schedule:
-    - cron: "0 */3 * * *"
+    - cron: "15 3 * * *" # 09:00 Nepal time (UTC+5:45)
   workflow_dispatch:
 permissions:
   contents: write
