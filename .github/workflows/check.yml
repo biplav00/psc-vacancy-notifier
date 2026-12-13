@@ -1,7 +1,7 @@
 name: check vacancies
 on:
-  schedule:
-    - cron: "15 3 * * *" # 09:00 Nepal time (UTC+5:45)
+  # Started at 09:00 Nepal time by cron-job.org through the GitHub API (README: "Daily run"),
+  # or by hand. No `schedule:` here: GitHub starts scheduled runs hours late.
   workflow_dispatch:
 permissions:
   contents: write
